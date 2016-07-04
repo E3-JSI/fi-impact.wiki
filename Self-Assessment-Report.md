@@ -24,9 +24,10 @@ The report has the following sections:
 
 10. The *“PDF”* action creates a printable PDF version of the report.
 
--   <embed src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image1.emf" width="400" height="266" />
 
-Figure 2.2: Scoring section speedometer
+<embed src="./media/image1.png" width="400" height="266" />
+
+**Scoring section speedometer**
 
 For each scoring section, the following information is provided:
 
@@ -38,42 +39,42 @@ For each scoring section, the following information is provided:
 
 -   *Speedometer:* This is perhaps the most informative part of each scoring section (Figure 2.2). It is a synthesis of knowledge about the particular score, as it shows sub-grantee’s performance against the average community performance. It also shows, in the background, the distribution of scores on the low/medium/high scale.
 
-<!-- -->
 
--   A typical report is shown in Figures 2.3. to 2.11.
+
+**A typical report is shown in the figures below:**
 
 <img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image2.png" width="559" height="243" />
 
-Figure 2.3: Self-Assessment Report, Heading Section
+Self-Assessment Report, Heading Section
 
 <img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image3.png" width="559" height="166" />
 
-Figure 2.4: Self-Assessment Report, Project Summary
+Self-Assessment Report, Project Summary
 
 <img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image4.png" width="559" height="241" />
 
-Figure 2.5: Self-Assessment Report, Innovation Focus
+Self-Assessment Report, Innovation Focus
 
 <img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image5.png" width="559" height="374" />
 
-Figure 2.6: Self-Assessment Report, Market Focus
+Self-Assessment Report, Market Focus
 
 <img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image6.png" width="559" height="248" />
 
-Figure 2.7: Self-Assessment Report, Feasibility
+Self-Assessment Report, Feasibility
 
 <img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image7.png" width="559" height="566" />
 
-Figure 2.8: Self-Assessment Report, Market Needs
+Self-Assessment Report, Market Needs
 
 <img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image8.png" width="559" height="623" />
 
-Figure 2.9: Self-Assessment Report, Social Impact
+Self-Assessment Report, Social Impact
 
 <img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image9.png" width="559" height="572" />
 
-Figure 2.10: Self-Assessment Report, Mattermark Section
+Self-Assessment Report, Mattermark Section
 
 <img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image10.png" width="559" height="370" />
 
-Figure 2.11: Self-Assessment Report, Overview
+Self-Assessment Report, Overview
