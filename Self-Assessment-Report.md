@@ -25,7 +25,7 @@ The report has the following sections:
 10. The *“PDF”* action creates a printable PDF version of the report.
 
 
-<embed src="./media/image1.png" width="400" height="266" />
+<img src="./media/image1.png" width="400" height="266" />
 
 **Scoring section speedometer**
 
