@@ -1,19 +1,55 @@
-# Compile
+#Prerequisites
+The following external components are required to successfully compile and install the system:
 
-# Install 
-## QMiner
-### QMiner Server
+- [QMiner](https://github.com/qminer/qminer)
+- Java 7+
+- [Apache Tomcat 7+](http://tomcat.apache.org/)
+- [Maven (for compilation)](https://maven.apache.org/)
+- other dependencies defined in the Maven project.
+
+This webapp has been tested on Windows 7 with Java 1.7.0.13 and Tomcat 7.x. 
+
+The system is composed of two main components (web servers): QMiner with the corresponding set of scripts and a Tomcat Webapp.
+
+#QMiner
+**Work in progress.**
+
+Take this section as guideline and adapt accordingly.
+## Compile
+## Install
 Where to get and how to install?
-### QMiner FI-IMPACT codebase
+## Settings
+Any deployment issues settings, like for example listening port.
 
-## Web application
-### Java and Tomcat
-### FI-IMPACT webapp
+# Web application
+##Compile
+- In order to compile the webapp you have to install **Java 1.7+** and **Maven** (tested with Maven 3.3.9).
+- get the project source from [github](https://github.com/JozefStefanInstitute/fi-impact)
+- from the project root run Maven with the install target: **mvn install**
+- If the build is successful, the deployment war is in the *target* directory and the unpacked webapp in in the *target/fi-impact*  directory of the project. You can use either to deploy to your Tomcat installation, under the *webapps* directory. 
+## Install
+You need a standard Tomcat 7+ installation before proceeding. We also assume you have a basic knowledge about Tomcat installation and management.
 
-# Settings
-## QMiner
-Any specific settings?
-## Webapp
-### Passwords Digest
-### web.xml and directory structure
-### users
+Then, you have to decide if you would like to use digested or plain text passwords. Digested is highly recommended, therefore the instructions that follow assume all passwords are digested.  
+  
+1. Deploy the fi-impact webapp: either copy the installation directory or deploy the war file
+2. Stop Tomcat 
+3. Set digest method
+	1. Open `$CATALINA_HOME\conf\server.xml`
+	2. Change the User Database digest method: `<Realm className="org.apache.catalina.realm.UserDatabaseRealm" resourceName="UserDatabase"/>` => `<Realm className="org.apache.catalina.realm.UserDatabaseRealm" resourceName="UserDatabase" digest="MD5"/>`
+	3. Save and close
+4. Digest existing passwords and create the `fiadmin` user. In this step, you will digest (ie replace plain password with hash) the current password and add the administrator user for the fiimpact webapp.
+	1. Open `$CATALINA_HOME\conf\tomcat-users.xml`
+	2. For each existing user replace the value of the `"password"` attribute with the MD5# of the values. You can do that with the digest script provided by Tomcat: `$CATALINA_HOME\bin\digest.bat  -a MD5 -e UTF-8 my_plain_text_password`
+	3. Create a new role and user by adding the following lines (replace 9999... with your MD5# password): 
+		1. `<role rolename="fiimpact"/>`
+		2. `<user username="fiadmin" password="999999999999999999999999" roles="fiimpact"/>`
+	4. Save and close
+ 5. Create the `$CATALINA_HOME\ailog` for log files
+ 4. You now need to customize few settings of your webapp deployed in in `$CATALINA_HOME\webapps\fi-impact:`
+	 1. In `fi-impact\WEB-INF\fop\fop.xconf` set the `<base>` element value (see example in the file).
+	 2. In `fi-impact\WEB-INF\web.xml` set the following `<context-param>` values:
+		 1. `upload-dir`is the directory where all imports are stored 
+		 2. `temp-upload-dir`is the temporary directory for imports d
+		 3. `qMinerUrl`URL to the QMiner server, see previous section
+6. You can now start Tomcat and test your webapp: go to http://server:port/fi-impact/fi-impact/ui/admin/index.html and try logging in.
