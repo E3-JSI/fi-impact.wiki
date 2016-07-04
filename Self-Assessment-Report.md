@@ -1,6 +1,5 @@
-### Self-Assessment Report
-
-The Self-Assessment Report has been developed as a web-based application. After the Impact Assessment survey is finalised, the data is transmitted and the assessment triggered automatically. In this process, the collected data is analysed and compared against the baseline. Results are then presented as a compiled report that consists of scores, explanations, interpretations and graphs. A detailed specification of captured parameters and formulas used to calculate KPIs is provided in Annex 1 and Deliverable D2.2\[6\].
+# Self-Assessment Report #
+The Self-Assessment Report has been developed as a web-based application. After the Impact Assessment survey is finalised, the data is transmitted and the assessment triggered automatically. In this process, the collected data is analysed and compared against the baseline. Results are then presented as a compiled report that consists of scores, explanations, interpretations and graphs. 
 
 The report has the following sections:
 
