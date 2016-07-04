@@ -9,17 +9,7 @@ The following external components are required to successfully compile and insta
 
 This webapp has been tested on Windows 7 with Java 1.7.0.13 and Tomcat 7.x. 
 
-The system is composed of two main components (web servers): QMiner with the corresponding set of scripts and a Tomcat Webapp.
-
-#QMiner
-**Work in progress.**
-
-Take this section as guideline and adapt accordingly.
-## Compile
-## Install
-Where to get and how to install?
-## Settings
-Any deployment issues settings, like for example listening port.
+The system is composed of two main components (web servers): Tomcat with the fi-impact webapp and QMiner with the corresponding set of scripts.
 
 # Web application
 ##Compile
@@ -53,3 +43,14 @@ Then, you have to decide if you would like to use digested or plain text passwor
 		 2. `temp-upload-dir`is the temporary directory for imports d
 		 3. `qMinerUrl`URL to the QMiner server, see previous section
 6. You can now start Tomcat and test your webapp: go to http://server:port/fi-impact/fi-impact/ui/admin/index.html and try logging in.
+
+#QMiner
+**Work in progress.**
+
+Take this section as guideline and adapt accordingly.
+## Compile
+## Install
+Where to get and how to install?
+## Settings
+Any deployment issues settings, like for example listening port.
+

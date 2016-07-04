@@ -1,7 +1,7 @@
 
 #FI-IMPACT Assessment and Benchmarking Webapp
 
-**Welcome to the FI-IMPACT WEBAPP Wiki, currently under construction.**
+**Welcome to the FI-IMPACT WEBAPP Wiki**
 
 This on-line self-assessment tool was developed as part of FI-IMPACT, an EU funded research project under
 the Future Internet PPP programme. 
