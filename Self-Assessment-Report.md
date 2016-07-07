@@ -54,7 +54,7 @@ Self-Assessment Report, Project Summary
 
 Self-Assessment Report, Innovation Focus
 
-<img src=",/media/image5.png" width="559" height="374" />
+<img src="./media/image5.png" width="559" height="374" />
 
 Self-Assessment Report, Market Focus
 
