@@ -17,7 +17,9 @@ The system is composed of two main components (web servers): Tomcat with the fi-
 - get the project source from [github](https://github.com/JozefStefanInstitute/fi-impact)
 - from the project root run Maven with the install target: **mvn install**
 - If the build is successful, the deployment war is in the *target* directory and the unpacked webapp in in the *target/fi-impact*  directory of the project. You can use either to deploy to your Tomcat installation, under the *webapps* directory. 
+
 ## Install
+
 You need a standard Tomcat 7+ installation before proceeding. We also assume you have a basic knowledge about Tomcat installation and management.
 
 Then, you have to decide if you would like to use digested or plain text passwords. Digested is highly recommended, therefore the instructions that follow assume all passwords are digested.  
