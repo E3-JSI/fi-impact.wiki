@@ -42,38 +42,38 @@ For each scoring section, the following information is provided:
 
 **A typical report is shown in the figures below:**
 
-<img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image2.png" width="559" height="243" />
+<img src="./media/image2.png" width="559" height="243" />
 
 Self-Assessment Report, Heading Section
 
-<img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image3.png" width="559" height="166" />
+<img src="./media/image3.png" width="559" height="166" />
 
 Self-Assessment Report, Project Summary
 
-<img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image4.png" width="559" height="241" />
+<img src="./media/image4.png" width="559" height="241" />
 
 Self-Assessment Report, Innovation Focus
 
-<img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image5.png" width="559" height="374" />
+<img src=",/media/image5.png" width="559" height="374" />
 
 Self-Assessment Report, Market Focus
 
-<img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image6.png" width="559" height="248" />
+<img src="./media/image6.png" width="559" height="248" />
 
 Self-Assessment Report, Feasibility
 
-<img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image7.png" width="559" height="566" />
+<img src="./media/image7.png" width="559" height="566" />
 
 Self-Assessment Report, Market Needs
 
-<img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image8.png" width="559" height="623" />
+<img src="./media/image8.png" width="559" height="623" />
 
 Self-Assessment Report, Social Impact
 
-<img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image9.png" width="559" height="572" />
+<img src="./media/image9.png" width="559" height="572" />
 
 Self-Assessment Report, Mattermark Section
 
-<img src="https://raw.githubusercontent.com/JozefStefanInstitute/fi-impact/master/src/wiki/media/image10.png" width="559" height="370" />
+<img src="./media/image10.png" width="559" height="370" />
 
 Self-Assessment Report, Overview
