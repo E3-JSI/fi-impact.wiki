@@ -7,7 +7,7 @@ The following external components are required to successfully compile and insta
 - [NPM]()
     - npm 2.11 or higher is required
 - [QMiner](https://github.com/qminer/qminer)
-    - If node.js and npm are required the QMiner library will be installed using the `run script` for Qminer Analytics. Instructions for separate installation and compiling from source can be found [here](https://github.com/qminer/qminer).
+    - If node.js and npm are acquired, QMiner library will be installed using the Qminer Analytics `run script`. Instructions for separate installation and compiling from source can be found [here](https://github.com/qminer/qminer).
 - [Apache Tomcat 7+](http://tomcat.apache.org/)
 - [Maven (for compilation)](https://maven.apache.org/)
 - other dependencies defined in the Maven project.
