@@ -54,8 +54,9 @@ QMiner Analytics part of the project performs data analytics using [QMiner](http
 -In order to compile the QMniner you have to install node.js v5.x, v4.x or v0.12.x and npm 2.11 or higher.
 ## Install
 Where to get and how to install?
-1.`cd src/node-analytics/`
-2.`./run.sh`
+1. From the root of fi-impact go to the root of the QMiner Analytics by running the command `cd src/node-analytics/`
+2. From `root/src/node-analytics/` the QMiner Analytics service can be started using the `run` script with the command ./run.sh`.
+
 ## Settings
 Any deployment issues settings, like for example listening port.
 
