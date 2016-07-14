@@ -3,6 +3,7 @@ The following external components are required to successfully compile and insta
 
 - [QMiner](https://github.com/qminer/qminer)
 - Java 7+
+- [Node.js](https://nodejs.org)
 - [Apache Tomcat 7+](http://tomcat.apache.org/)
 - [Maven (for compilation)](https://maven.apache.org/)
 - other dependencies defined in the Maven project.
@@ -46,13 +47,15 @@ Then, you have to decide if you would like to use digested or plain text passwor
 		 3. `qMinerUrl`URL to the QMiner server, see previous section
 6. You can now start Tomcat and test your webapp: go to http://server:port/fi-impact/fi-impact/ui/admin/index.html and try logging in.
 
-#QMiner
-**Work in progress.**
+#QMiner Analytics
+QMiner Analytics part of the project performs data analytics using [QMiner](http://qminer.ijs.si/) - data analytics platform for processing large-scale real-time streams containing structured and unstructured data. This part of the project is located in the `root/src/node-analytics/` directory of the repository.
 
-Take this section as guideline and adapt accordingly.
 ## Compile
+-In order to compile the QMniner you have to install node.js v5.x, v4.x or v0.12.x and npm 2.11 or higher.
 ## Install
 Where to get and how to install?
+1.`cd src/node-analytics/`
+2.`./run.sh`
 ## Settings
 Any deployment issues settings, like for example listening port.
 
