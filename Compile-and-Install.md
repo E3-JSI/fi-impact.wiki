@@ -53,12 +53,12 @@ Then, you have to decide if you would like to use digested or plain text passwor
 
 #QMiner Analytics
 QMiner Analytics part of the project performs data analytics using [QMiner](http://qminer.ijs.si/) - data analytics platform for processing large-scale real-time streams containing structured and unstructured data. This part of the project is located in the `root/src/node-analytics/` directory of the repository.
-It is assumed that the repository was obtained using the `git clone fi-impact` command and that the prerequisites node.js and npm are installed.
+It is assumed that the source was required from [github](https://github.com/JozefStefanInstitute/fi-impact) repository and that the prerequisites node.js and npm are installed.
  
 ## Install
 
 1. From the root of fi-impact go to the root of the QMiner Analytics by running the command `cd src/node-analytics/`
-2. From `root/src/node-analytics/` the QMiner Analytics start the service using the ____run scrip____t with command the `./run.sh`.
+2. From `root/src/node-analytics/` the QMiner Analytics start the service using the _run script_ with command the `./run.sh`.
     1. The _run script_ first executes `npm install` command. This command downloads all the required node.js packages required for the Node Analytics, using the NPM (node package manager). This includes the QMiner, which is the core for QMiner Analytics. The packages which are downloaded and installed using the npm install command are specified in the `root/src/node-analytics/package.json` file.
     2. Next the _run script_ moves to `root/src/node-analytics/src/` and executes `node app` command. This command starts the QMiner Analytics node application.
 
