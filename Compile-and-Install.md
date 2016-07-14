@@ -3,7 +3,7 @@ The following external components are required to successfully compile and insta
 
 - Java 7+
 - [Node.js](https://nodejs.org)
-    - In order to compile the QMniner you have to install node.js v5.x, v4.x or v0.12.x
+    - In order to compile the QMniner you have to install node.js v6.x, v5.x, v4.x or v0.12.x
 - [NPM]()
     - npm 2.11 or higher is required
 - [QMiner](https://github.com/qminer/qminer)
