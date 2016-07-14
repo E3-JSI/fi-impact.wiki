@@ -59,11 +59,11 @@ It is assumed that the source was required from [github](https://github.com/Joze
 
 1. From the root of fi-impact go to the root of the QMiner Analytics by running the command `cd src/node-analytics/`
 2. From `root/src/node-analytics/` start the service using the _run script_ with command `./run.sh`.
-    1. The _run script_ first executes `npm install` command. This command downloads all the required node.js packages required for _Node Analytics_, using the NPM (node package manager). This includes the QMiner, which is the core for QMiner Analytics. The packages which are downloaded and installed using the npm install command are specified in the `root/src/node-analytics/package.json` file.
-    2. Next the _run script_ moves to `root/src/node-analytics/src/` and executes `node app` command. This command starts the QMiner Analytics node application.
+    1. The _run script_ first executes `npm install` command. This command downloads all the required node.js packages required for _QMiner Analytics_, using the NPM (node package manager). This includes the QMiner, which is the core for _QMiner Analytics_. The packages which are downloaded and installed using the npm install command are specified in the `root/src/node-analytics/package.json` file.
+    2. Next the _run script_ moves to `root/src/node-analytics/src/` and executes `node app` command. This command starts the _QMiner Analytics_ node application.
 
 ## Settings
-QMiner Analytics application specific setting are defined in the `root/src/node-analytics/src/config/main_config.json` file:
+_QMiner Analytics_ application specific setting are defined in the `root/src/node-analytics/src/config/main_config.json` file:
 * `MDS_time_sec` - number of seconds Image result for multidimensional scaling (MDS) algorithm is executed.
 * `MDS_max_steps` - limit of steps for MDS algorithm.
 * `prj_data_fn` - if the data is loaded from the static file, specify the file name in `root/src/node-analytics/data/ directory` of the project.
