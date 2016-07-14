@@ -59,7 +59,7 @@ It is assumed that the source was required from [github](https://github.com/Joze
 
 1. From the root of fi-impact go to the root of the QMiner Analytics by running the command `cd src/node-analytics/`
 2. From `root/src/node-analytics/` start the service using the _run script_ with command `./run.sh`.
-    1. The _run script_ first executes `npm install` command. This command downloads all the required node.js packages required for the Node Analytics, using the NPM (node package manager). This includes the QMiner, which is the core for QMiner Analytics. The packages which are downloaded and installed using the npm install command are specified in the `root/src/node-analytics/package.json` file.
+    1. The _run script_ first executes `npm install` command. This command downloads all the required node.js packages required for _Node Analytics_, using the NPM (node package manager). This includes the QMiner, which is the core for QMiner Analytics. The packages which are downloaded and installed using the npm install command are specified in the `root/src/node-analytics/package.json` file.
     2. Next the _run script_ moves to `root/src/node-analytics/src/` and executes `node app` command. This command starts the QMiner Analytics node application.
 
 ## Settings
