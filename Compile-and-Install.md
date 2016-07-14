@@ -1,16 +1,20 @@
 #Prerequisites
 The following external components are required to successfully compile and install the system:
 
-- [QMiner](https://github.com/qminer/qminer)
 - Java 7+
 - [Node.js](https://nodejs.org)
+    - In order to compile the QMniner you have to install node.js v5.x, v4.x or v0.12.x
+- [NPM]()
+    - npm 2.11 or higher is required
+- [QMiner](https://github.com/qminer/qminer)
+    - If node.js and npm are required the QMiner library will be installed using the `run script` for Qminer Analytics. Instructions for separate installation and compiling from source can be found [here](https://github.com/qminer/qminer).
 - [Apache Tomcat 7+](http://tomcat.apache.org/)
 - [Maven (for compilation)](https://maven.apache.org/)
 - other dependencies defined in the Maven project.
 
 This webapp has been tested on Windows 7 with Java 1.7.0.13 and Tomcat 7.x. 
 
-The system is composed of two main components (web servers): Tomcat with the fi-impact webapp and QMiner with the corresponding set of scripts.
+The system is composed of two main components (web servers): Tomcat with the fi-impact webapp and QMiner Analytics with the corresponding set of scripts.
 
 # Web application
 ##Compile
@@ -49,14 +53,20 @@ Then, you have to decide if you would like to use digested or plain text passwor
 
 #QMiner Analytics
 QMiner Analytics part of the project performs data analytics using [QMiner](http://qminer.ijs.si/) - data analytics platform for processing large-scale real-time streams containing structured and unstructured data. This part of the project is located in the `root/src/node-analytics/` directory of the repository.
-
-## Compile
--In order to compile the QMniner you have to install node.js v5.x, v4.x or v0.12.x and npm 2.11 or higher.
+It is assumed that the repository was obtained using the `git clone fi-impact` command and that the prerequisites node.js and npm are installed.
+ 
 ## Install
-Where to get and how to install?
+
 1. From the root of fi-impact go to the root of the QMiner Analytics by running the command `cd src/node-analytics/`
-2. From `root/src/node-analytics/` the QMiner Analytics service can be started using the `run` script with the command ./run.sh`.
+2. From `root/src/node-analytics/` the QMiner Analytics start the service using the ____run scrip____t with command the `./run.sh`.
+    1. The ____run script____ first executes `npm install` command. This command downloads all the required node.js packages required for the Node Analytics, using the NPM (node package manager). This includes the QMiner, which is the core for QMiner Analytics. The packages which are downloaded and installed using the npm install command are specified in the `root/src/node-analytics/package.json` file.
+    2. Next the ____run script____ moves to `root/src/node-analytics/src/` and executes `node app` command. This command starts the QMiner Analytics node application.
 
 ## Settings
-Any deployment issues settings, like for example listening port.
+QMiner Analytics application specific setting are defined in the `root/src/node-analytics/src/config/main_config.json` file:
+* `MDS_time_sec` - number of seconds Image result for multidimensional scaling (MDS) algorithm is executed.
+* `MDS_max_steps` - limit of steps for MDS algorithm.
+* `prj_data_fn` - if the data is loaded from the static file, specify the file name in `root/src/node-analytics/data/ directory` of the project.
+* `main_graph_fn` - specify the file name for storing main graph computed using textual features.
+* `main_graph_all_fn` - specify file name for storing main graph based on all features.
 
